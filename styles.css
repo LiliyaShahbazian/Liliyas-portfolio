@@ -6577,3 +6577,24 @@ body,
     font-size: clamp(43px, 12vw, 56px);
   }
 }
+
+/* A hand-drawn notebook pencil for mouse and trackpad devices. */
+@media (hover: hover) and (pointer: fine) {
+  :root {
+    --pencil-cursor: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='32'%20height='32'%20viewBox='0%200%2032%2032'%3E%3Cg%20transform='rotate(-3%2016%2016)'%20stroke='%23412337'%20stroke-width='1.2'%20stroke-linejoin='round'%3E%3Cpath%20d='M3%2028l4.4-7.6L22.8%205l4.2%204.2-15.5%2015.4L3%2028z'%20fill='%23fff9f4'/%3E%3Cpath%20d='M7.4%2020.4L22.8%205l4.2%204.2-15.5%2015.4z'%20fill='%23e76f9d'/%3E%3Cpath%20d='M20.8%207l2-2L27%209.2l-2%202z'%20fill='%2370a9b9'/%3E%3Cpath%20d='M22.8%205l1.8-1.8c.5-.5%201.3-.5%201.8%200l2.4%202.4c.5.5.5%201.3%200%201.8L27%209.2z'%20fill='%23f7bdd7'/%3E%3Cpath%20d='M3%2028l1.6-2.8%201.2%201.2z'%20fill='%23412337'%20stroke='none'/%3E%3Cpath%20d='M9.2%2021.1L23.7%206.6'%20fill='none'%20stroke='%23ffd9e7'%20stroke-width='.8'%20stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  html,
+  body,
+  body * {
+    cursor: var(--pencil-cursor) 3 28, auto !important;
+  }
+
+  a,
+  button,
+  [role="button"],
+  summary,
+  label {
+    cursor: var(--pencil-cursor) 3 28, pointer !important;
+  }
+}
