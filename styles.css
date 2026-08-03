@@ -6506,18 +6506,38 @@ body,
 /* Mobile viewport fixes: keep the title clear, simplify portals and make the menu fully usable. */
 @media (max-width: 700px) {
   .hero__title {
+    top: 126px;
     width: calc(100% - 24px);
     font-size: clamp(76px, 22vw, 96px);
+    overflow: visible;
   }
 
   .hero__title .hero__name {
     max-width: 100%;
-    padding: 0 0.1em 0.08em;
+    padding: 0.08em 0.1em 0.14em;
     line-height: 0.92;
+    overflow: visible;
+  }
+
+  .hero__title .hero__letter:nth-child(5) {
+    margin: -0.08em -0.07em -0.12em;
+    padding: 0.08em 0.07em 0.12em;
+    overflow: visible;
+    will-change: auto;
   }
 
   .portal-arrow {
     display: none;
+  }
+
+  .portal-label {
+    padding: 0.08em 0.16em 0.14em;
+    line-height: 1.05;
+    overflow: visible;
+  }
+
+  .portal-option--projects .portal-label {
+    right: 28px;
   }
 
   .mobile-menu {
