@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Liliya's personal Technical Art portfolio, featuring Unity VFX, character pipelines and tool development."
+    />
+    <meta name="theme-color" content="#f8b8d0" />
+    <title>Liliya | Technical Artist Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;family=DM+Mono:wght@400;500&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&amp;family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600;6..12,700;6..12,800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=23" />
+    <script src="script.js?v=23" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to the good stuff</a>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <div class="ticker" aria-label="Welcome message">
+      <div class="ticker__track">
+        <span>UNITY VFX · CHARACTER PIPELINES</span><i>✿</i>
+        <span>TECHNICAL ART · TOOL DEVELOPMENT</span><i>✿</i>
+        <span>UNITY VFX · CHARACTER PIPELINES</span><i>✿</i>
+        <span>TECHNICAL ART · TOOL DEVELOPMENT</span><i>✿</i>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Liliya, back to top">
+        <span>Liliya</span><b>♡</b>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="email-pill" href="mailto:lily.shahbazian@gmail.com">
+        <span>Let’s talk</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+
+      <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+        <a href="#about">About <span>01</span></a>
+        <a href="#portfolio">Portfolio <span>02</span></a>
+        <a href="#contact">Contact <span>03</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero__wash" aria-hidden="true"></div>
+        <div class="hero__motion-field" aria-hidden="true">
+          <span class="motion-blob motion-blob--one"></span>
+          <span class="motion-blob motion-blob--two"></span>
+          <span class="motion-dot motion-dot--one"></span>
+          <span class="motion-dot motion-dot--two"></span>
+          <span class="motion-dot motion-dot--three"></span>
+        </div>
+        <span class="doodle doodle--flower" data-parallax="-0.7" aria-hidden="true">✿</span>
+        <span class="doodle doodle--glimmer" data-parallax="0.8" aria-hidden="true"></span>
+        <span class="doodle doodle--heart" data-parallax="-0.4" aria-hidden="true">♥</span>
+        <span class="doodle doodle--loop" data-parallax="0.5" aria-hidden="true"></span>
+
+        <div class="hero__kicker reveal">
+          <span>TECHNICAL ARTIST</span>
+          <span class="kicker-line"></span>
+          <span>TEL AVIV · IL</span>
+        </div>
+
+        <h1 class="hero__title" id="hero-title" aria-label="Liliya, personal portfolio 2026">
+          <span class="hero__name" aria-hidden="true">
+            <span class="hero__letter" style="--letter-index: 0">L</span>
+            <span class="hero__letter" style="--letter-index: 1">I</span>
+            <span class="hero__letter" style="--letter-index: 2">L</span>
+            <span class="hero__letter" style="--letter-index: 3">I</span>
+            <span class="hero__letter" style="--letter-index: 4">Y</span>
+            <span class="hero__letter" style="--letter-index: 5">A</span>
+          </span>
+          <span class="hero__subtitle" aria-hidden="true">PERSONAL PORTFOLIO · 2026</span>
+        </h1>
+
+        <div class="hero__portrait">
+          <div class="portrait-halo" aria-hidden="true"></div>
+          <div class="portrait-frame">
+            <img
+              class="portrait-base"
+              src="assets/lilia-characters-v4.png?v=2"
+              alt="Liliya posing with a colorful illustrated version of herself"
+              fetchpriority="high"
+            />
+            <img
+              class="portrait-wink portrait-wink--illustrated"
+              src="assets/lilia-characters-illustrated-wink.png?v=1"
+              alt=""
+              aria-hidden="true"
+              fetchpriority="high"
+            />
+            <img
+              class="portrait-wink portrait-wink--real"
+              src="assets/lilia-characters-real-wink.png?v=1"
+              alt=""
+              aria-hidden="true"
+              fetchpriority="high"
+            />
+            <span class="wink-effects" aria-hidden="true">
+              <i class="wink-spark wink-spark--illustrated">✦</i>
+              <i class="wink-spark wink-spark--real">✦</i>
+            </span>
+          </div>
+        </div>
+
+        <span class="character-note" aria-hidden="true">BETWEEN REALITY &amp; ILLUSTRATION</span>
+
+        <a class="scroll-sticker" href="#portals" aria-label="Scroll to portfolio choices">
+          <b>EXPLORE</b>
+          <span aria-hidden="true">↓</span>
+        </a>
+
+        <div class="hero__scallop" aria-hidden="true"></div>
+      </section>
+
+      <section class="paper-portals" id="portals" aria-labelledby="portal-title">
+        <div class="portal-heading reveal">
+          <span>OPEN THE NOTEBOOK</span>
+          <h2 id="portal-title">Where do you<br />want to peek?</h2>
+        </div>
+
+        <div class="portal-options">
+          <a class="portal-option portal-option--work reveal" href="#projects">
+            <span class="portal-label">VIEW<br />PROJECTS</span>
+            <span class="portal-arrow" aria-hidden="true">↘</span>
+            <span class="portal-hole" aria-hidden="true">
+              <i class="paper-flap paper-flap--one"></i>
+              <i class="paper-flap paper-flap--two"></i>
+              <i class="paper-flap paper-flap--three"></i>
+              <i class="paper-flap paper-flap--four"></i>
+              <b></b>
+            </span>
+          </a>
+
+          <a class="portal-option portal-option--projects reveal" href="#about">
+            <span class="portal-label">ABOUT</span>
+            <span
+              class="portal-arrow"
+              data-desktop-arrow="↖"
+              data-mobile-arrow="↘"
+              aria-hidden="true"
+            ></span>
+            <span class="portal-hole" aria-hidden="true">
+              <i class="paper-flap paper-flap--one"></i>
+              <i class="paper-flap paper-flap--two"></i>
+              <i class="paper-flap paper-flap--three"></i>
+              <i class="paper-flap paper-flap--four"></i>
+              <b></b>
+            </span>
+          </a>
+        </div>
+
+        <p class="portal-scroll-note">or scroll for portfolio highlights ↓</p>
+      </section>
+
+      <section class="work pink-destination" id="portfolio" aria-labelledby="work-title">
+        <div class="section-intro reveal">
+          <span class="section-number">01 / PLAYABLE WORK</span>
+          <p class="scribble">Built in Unity</p>
+          <h2 id="work-title">Playable<br /><em>projects</em></h2>
+          <p class="section-copy">
+            Three browser-playable games exploring responsive controls, satisfying
+            feedback, physics and polished moment-to-moment feel.
+          </p>
+        </div>
+
+        <div class="games-grid" id="projects">
+          <a
+            class="game-card reveal"
+            href="https://liliyashahbazian.github.io/games/royal-run"
+            data-game-title="Royal Run"
+          >
+            <span class="game-card__visual">
+              <img
+                src="https://liliyashahbazian.github.io/games/royal-run/thumbnail.png"
+                alt="Royal Run gameplay"
+                loading="lazy"
+              />
+              <span class="game-card__number">01</span>
+              <span class="game-card__play">PLAY ↗</span>
+            </span>
+            <span class="game-card__copy">
+              <span class="game-card__title">Royal Run</span>
+              <span class="game-card__description">
+                Sprint, dodge, and dash through royal obstacles in this fast-paced endless runner.
+              </span>
+              <span class="game-card__tags"><i>RUNNER</i><i>UNITY</i><i>ARCADE</i></span>
+            </span>
+          </a>
+
+          <a
+            class="game-card reveal"
+            href="https://liliyashahbazian.github.io/games/galaxy-strike"
+            data-game-title="Galaxy Strike"
+          >
+            <span class="game-card__visual">
+              <img
+                src="https://liliyashahbazian.github.io/games/galaxy-strike/thumbnail.png"
+                alt="Galaxy Strike gameplay"
+                loading="lazy"
+              />
+              <span class="game-card__number">02</span>
+              <span class="game-card__play">PLAY ↗</span>
+            </span>
+            <span class="game-card__copy">
+              <span class="game-card__title">Galaxy Strike</span>
+              <span class="game-card__description">
+                A fast-paced space shooter where you battle enemy fleets and protect the galaxy.
+              </span>
+              <span class="game-card__tags"><i>ACTION</i><i>SHOOTER</i><i>ARCADE</i></span>
+            </span>
+          </a>
+
+          <a
+            class="game-card reveal"
+            href="https://liliyashahbazian.github.io/games/rocket-boost"
+            data-game-title="Rocket Boost"
+          >
+            <span class="game-card__visual">
+              <img
+                src="https://liliyashahbazian.github.io/games/rocket-boost/thumbnail.png"
+                alt="Rocket Boost gameplay"
+                loading="lazy"
+              />
+              <span class="game-card__number">03</span>
+              <span class="game-card__play">PLAY ↗</span>
+            </span>
+            <span class="game-card__copy">
+              <span class="game-card__title">Rocket Boost</span>
+              <span class="game-card__description">
+                Pilot a rocket through physics-based obstacle courses and master every burst of thrust.
+              </span>
+              <span class="game-card__tags"><i>PHYSICS</i><i>PUZZLE</i><i>CASUAL</i></span>
+            </span>
+          </a>
+        </div>
+
+        <div class="work-marquee" aria-hidden="true">
+          <div>
+            <span>UNITY GAMES</span><i>✿</i><span>BUILT WITH C#</span><i>✿</i>
+            <span>UNITY GAMES</span><i>✿</i><span>BUILT WITH C#</span><i>✿</i>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-tech blue-destination" id="about" aria-labelledby="about-title">
+        <div class="about-tech__intro reveal">
+          <span class="section-number">02 / ABOUT</span>
+          <p class="scribble">Hi, I’m Liliya ✿</p>
+          <h2 id="about-title">Artistic eye.<br /><em>Technical mind.</em></h2>
+          <p class="about-tech__lead">
+            I’m a Unity game developer and Technical Artist passionate about creating
+            polished, engaging experiences that bring joy to players.
+          </p>
+          <div class="about-tech__constellation" aria-hidden="true">
+            <span class="about-tech__orbit about-tech__orbit--outer">
+              <i class="about-tech__node about-tech__node--unity">UNITY</i>
+              <i class="about-tech__node about-tech__node--code">C#</i>
+              <i class="about-tech__node about-tech__node--vfx">VFX</i>
+            </span>
+            <span class="about-tech__orbit about-tech__orbit--inner"></span>
+            <strong>ART <b>♡</b> CODE</strong>
+          </div>
+        </div>
+
+        <div class="about-tech__details reveal">
+          <p>
+            I love building gameplay that clicks right away, whether it’s a physics-based
+            puzzle or a fast-paced arcade game. Bridging visuals, performance and feel is
+            my favorite part of the process.
+          </p>
+          <div class="about-tech__skills">
+            <h3>TOOLS &amp; SKILLS</h3>
+            <ul>
+              <li>Unity &amp; C#</li>
+              <li>Unity VFX</li>
+              <li>Character pipelines</li>
+              <li>Physics &amp; animation</li>
+              <li>Game &amp; level design</li>
+              <li>Tool development</li>
+            </ul>
+          </div>
+          <div class="about-tech__links">
+            <a
+              class="resume-link"
+              href="assets/Liliya-Shahbazian-Resume-2026.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >RESUME ↗</a>
+            <a href="https://github.com/LiliyaShahbazian" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+            <a href="https://linkedin.com/in/liliya-shahbazian" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <span class="contact__doodle contact__doodle--one" aria-hidden="true">♡</span>
+        <span class="contact__doodle contact__doodle--two" aria-hidden="true">✿</span>
+        <div class="contact__inner reveal">
+          <span class="section-number">03 / GET IN TOUCH</span>
+          <p>Have a project in mind?</p>
+          <h2 id="contact-title">Let’s create<br /><em>something memorable.</em></h2>
+          <div class="contact__actions">
+            <a href="mailto:lily.shahbazian@gmail.com">lily.shahbazian@gmail.com <span>↗</span></a>
+            <button class="copy-email" type="button" data-email="lily.shahbazian@gmail.com">
+              Copy email
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand brand--footer" href="#home"><span>Liliya</span><b>♡</b></a>
+      <p>TECHNICAL ART · UNITY VFX · TOOLS</p>
+      <p>© <span id="year"></span> LILIYA</p>
+    </footer>
+
+    <dialog class="project-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close project">×</button>
+      <div class="dialog-art" aria-hidden="true"><span>✿</span><i>♡</i></div>
+      <div class="dialog-copy">
+        <span class="section-number" id="dialog-kind">BRAND WORLD</span>
+        <h2 id="dialog-title">Pink Hours</h2>
+        <p id="dialog-description"></p>
+        <div class="dialog-tags" id="dialog-tags"></div>
+      </div>
+    </dialog>
+
+    <dialog class="game-player" aria-labelledby="game-player-title">
+      <div class="game-player__bar">
+        <div>
+          <span>NOW PLAYING</span>
+          <h2 id="game-player-title">Game</h2>
+        </div>
+        <button class="game-player__close" type="button" aria-label="Close game">×</button>
+      </div>
+      <div class="game-player__stage">
+        <div class="game-player__loading" aria-hidden="true">
+          <span></span>
+          <p>Loading game…</p>
+        </div>
+        <iframe
+          class="game-player__frame"
+          title="Playable game"
+          allow="autoplay; fullscreen; gamepad"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </dialog>
+
+    <div class="page-tear" aria-hidden="true">
+      <div class="page-tear__blue">
+        <span class="page-tear__grid"></span>
+      </div>
+      <span class="page-tear__paper page-tear__paper--top"></span>
+      <span class="page-tear__paper page-tear__paper--bottom"></span>
+      <span class="page-tear__rip-line"></span>
+      <span class="page-tear__mouth"></span>
+      <span class="page-tear__scrap page-tear__scrap--one"></span>
+      <span class="page-tear__scrap page-tear__scrap--two"></span>
+      <span class="page-tear__scrap page-tear__scrap--three"></span>
+      <span class="page-tear__scrap page-tear__scrap--four"></span>
+    </div>
+
+    <div class="toast" role="status" aria-live="polite">Email copied! ♡</div>
+  </body>
+</html>
